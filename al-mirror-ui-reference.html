@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Al mirror · UI 静态参考</title>
+  <style>
+    :root{color-scheme:light;background:#eeebf0;color:#211925;font:16px/1.5 system-ui,sans-serif}
+    *{box-sizing:border-box}
+    body{margin:0}
+    main{max-width:1540px;margin:auto;padding:clamp(20px,4vw,56px)}
+    header{padding-bottom:22px;border-bottom:1px solid #d6ccdc}
+    h1{margin:0;font-size:clamp(28px,4.2vw,44px);line-height:1.15;letter-spacing:-.04em}
+    header p{margin:10px 0 0;color:#5d5062;font-size:14px}
+    .screens{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:24px;margin-top:24px}
+    figure{margin:0;min-width:0}
+    .screen-link{display:block;border-radius:16px;background:#17131c;overflow:hidden}
+    img{display:block;width:100%;height:auto}
+    figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:10px 0;font-size:14px}
+    figcaption a{color:#57416d;font-size:12px;text-underline-offset:3px;white-space:nowrap}
+    a:focus-visible{outline:2px solid #603a83;outline-offset:4px}
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Al mirror · UI 静态参考</h1>
+      <p>iPhone 17 比例 · 每张 PNG 为 1206 × 2622 px。点击图片查看原尺寸。</p>
+    </header>
+    <section class="screens" aria-label="页面截图">
+      <figure>
+        <a class="screen-link" href="ui-home.png" target="_blank" rel="noopener">
+          <img src="ui-home.png" width="1206" height="2622" alt="Home 首页，包含五个快捷入口、分类和模板卡片">
+        </a>
+        <figcaption><strong>Home</strong><a href="ui-home.png" download>下载 PNG</a></figcaption>
+      </figure>
+      <figure>
+        <a class="screen-link" href="ui-templates.png" target="_blank" rel="noopener">
+          <img src="ui-templates.png" width="1206" height="2622" alt="Templates 模板页，默认选中 Photos">
+        </a>
+        <figcaption><strong>Templates</strong><a href="ui-templates.png" download>下载 PNG</a></figcaption>
+      </figure>
+      <figure>
+        <a class="screen-link" href="ui-launch.png" target="_blank" rel="noopener">
+          <img src="ui-launch.png" width="1206" height="2622" alt="启动页，彩色 M、品牌标语和底部四颗星">
+        </a>
+        <figcaption><strong>启动页</strong><a href="ui-launch.png" download>下载 PNG</a></figcaption>
+      </figure>
+      <figure>
+        <a class="screen-link" href="ui-onboarding-welcome.png" target="_blank" rel="noopener">
+          <img src="ui-onboarding-welcome.png" width="1206" height="2622" alt="新人引导第一页，双列写真瀑布流和 Continue 按钮">
+        </a>
+        <figcaption><strong>引导 1 · 欢迎页</strong><a href="ui-onboarding-welcome.png" download>下载 PNG</a></figcaption>
+      </figure>
+      <figure>
+        <a class="screen-link" href="ui-onboarding-looks.png" target="_blank" rel="noopener">
+          <img src="ui-onboarding-looks.png" width="1206" height="2622" alt="新人引导第二页，One photo Many looks 和写真样例">
+        </a>
+        <figcaption><strong>引导 2 · One photo</strong><a href="ui-onboarding-looks.png" download>下载 PNG</a></figcaption>
+      </figure>
+    </section>
+  </main>
+</body>
+</html>
